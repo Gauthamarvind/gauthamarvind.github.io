@@ -7,10 +7,10 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>
-        :root { --neon: #00f0ff; --dark: #020202; }
+        :root { --neon: #d9bd80; --dark: #101827; }
         body { background-color: var(--dark); color: #fff; font-family: 'Inter', sans-serif; scroll-behavior: smooth; overflow-x: hidden; }
-        .tech-font { font-family: 'Orbitron', sans-serif; }
-        .neon-text { color: var(--neon); text-shadow: 0 0 15px rgba(0, 240, 255, 0.6); }
+        .tech-font { font-family: 'Inter', sans-serif; }
+        .neon-text { color: var(--neon); text-shadow: none; }
         
         /* Particle Layer */
         #bg-canvas { position: fixed; top: 0; left: 0; z-index: 1; pointer-events: none; }
@@ -41,22 +41,22 @@
         
         .card-hex { 
             background: rgba(0, 0, 0, 0.6); 
-            border: 1px solid rgba(0, 240, 255, 0.1); 
-            clip-path: polygon(4% 0, 100% 0, 100% 90%, 96% 100%, 0 100%, 0 10%); 
+            border: 1px solid rgba(217, 189, 128, 0.1); 
+            border-radius: 12px; 
             transition: all 0.4s ease;
             backdrop-filter: blur(10px);
         }
-        .card-hex:hover { border-color: var(--neon); background: rgba(0, 240, 255, 0.1); transform: translateY(-5px); }
+        .card-hex:hover { border-color: var(--neon); background: rgba(217, 189, 128, 0.1); transform: translateY(-5px); }
 
         #contact-modal { display: none; position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,0.95); backdrop-filter: blur(20px); align-items: center; justify-content: center; padding: 20px; }
-        .modal-box { border: 1px solid var(--neon); box-shadow: 0 0 30px rgba(0, 240, 255, 0.2); width: 100%; max-width: 500px; }
+        .modal-box { border: 1px solid var(--neon); box-shadow: 0 0 30px rgba(217, 189, 128, 0.2); width: 100%; max-width: 500px; }
 
         @media (max-width: 768px) {
             .timeline-line, .timeline-dot { left: 20px; }
             .timeline-content { width: 90% !important; margin-left: 40px !important; text-align: left !important; }
             .hero-title { font-size: 3rem !important; }
         }
-    html { scroll-padding-top: 10rem; } :focus-visible { outline: 2px solid var(--neon); outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } #bg-canvas { display: none; } .ai-reveal { opacity: 1; } } </style>
+    html { scroll-padding-top: 10rem; } :focus-visible { outline: 2px solid var(--neon); outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } #bg-canvas { display: none; } .ai-reveal { opacity: 1; } } #bg-canvas { display: none; } .bg-image-section.min-h-screen { background-image: linear-gradient(135deg, #101827 0%, #27384b 100%) !important; } .ai-reveal, .ai-reveal.active { opacity: 1; animation: none; } #experience ul { position: relative; list-style: none; padding: 0; } #experience ul::before { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: linear-gradient(180deg, transparent, #d9bd80 12%, #d9bd80 88%, transparent); } #experience ul > li { position: relative; width: calc(50% - 32px); margin-top: 0 !important; margin-bottom: 1.25rem; padding: 1.25rem 1.5rem; border: 1px solid rgba(217, 189, 128, 0.28); border-radius: 8px; background: linear-gradient(120deg, #1b2c42, #101b2d); transition: border-color .25s, transform .25s; } #experience ul > li:nth-child(even) { margin-left: auto; } #experience ul > li:hover { border-color: #d9bd80; transform: translateY(-3px); } #experience ul > li::after { content: ""; position: absolute; top: 1.75rem; width: 32px; height: 1px; background: #d9bd80; right: -32px; } #experience ul > li:nth-child(even)::after { left: -32px; right: auto; } #experience ul > li::before { content: ""; position: absolute; top: calc(1.75rem - 4px); right: -37px; width: 9px; height: 9px; border-radius: 50%; background: #d9bd80; box-shadow: 0 0 12px rgba(217, 189, 128, .55); z-index: 1; } #experience ul > li:nth-child(even)::before { left: -37px; right: auto; } #experience li h3 { font-size: 1rem; line-height: 1.4; } #experience li p { margin-top: .5rem; color: #d9bd80; font-size: .8rem; letter-spacing: .05em; text-transform: uppercase; } @media (max-width: 767px) { #experience ul::before { left: 8px; } #experience ul > li, #experience ul > li:nth-child(even) { width: auto; margin-left: 40px; } #experience ul > li::after, #experience ul > li:nth-child(even)::after { left: -32px; right: auto; } #experience ul > li::before, #experience ul > li:nth-child(even)::before { left: -37px; right: auto; } } @keyframes experiencePulse { 0%, 100% { box-shadow: 0 0 6px rgba(217, 189, 128, .25); } 50% { box-shadow: 0 0 18px rgba(217, 189, 128, .8); } } #experience ul > li::before { animation: experiencePulse 3s ease-in-out infinite; } #experience ul > li:nth-child(2)::before { animation-delay: .3s; } #experience ul > li:nth-child(3)::before { animation-delay: .6s; } #experience ul > li:nth-child(4)::before { animation-delay: .9s; } #experience ul > li:nth-child(5)::before { animation-delay: 1.2s; } @keyframes experienceEnter { from { opacity: 0; translate: 0 18px; } to { opacity: 1; translate: 0 0; } } @supports (animation-timeline: view()) { #experience ul > li { animation: experienceEnter linear both; animation-timeline: view(); animation-range: entry 0% entry 30%; } } @media (prefers-reduced-motion: reduce) { #experience ul > li, #experience ul > li::before { animation: none !important; transition: none !important; } } @keyframes experiencePulse { 0%, 100% { box-shadow: 0 0 4px rgba(217, 189, 128, .15); } 50% { box-shadow: 0 0 10px rgba(217, 189, 128, .35); } } #experience ul > li::before { animation-duration: 5s; } @keyframes experienceEnter { from { opacity: .85; translate: 0 6px; } to { opacity: 1; translate: 0 0; } } @supports (animation-timeline: view()) { #experience ul > li { animation-range: entry 0% entry 60%; } } #experience ul > li { transition: border-color .45s cubic-bezier(.22, 1, .36, 1), transform .45s cubic-bezier(.22, 1, .36, 1), box-shadow .45s ease; } #experience ul > li:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0, 0, 0, .18); } </style>
 </head>
 <body class="antialiased">
 
@@ -75,14 +75,14 @@
     <!-- CONTACT MODAL -->
     <div id="contact-modal" onclick="toggleModal()">
         <div class="modal-box p-8 md:p-12 bg-black tech-font relative" onclick="event.stopPropagation()">
-            <h2 class="text-2xl mb-8 neon-text uppercase">Contact Interface</h2>
+            <h2 class="text-2xl mb-8 neon-text uppercase">Get in touch</h2>
             <div class="space-y-8">
                 <div class="group">
-                    <p class="text-[9px] text-gray-300 tracking-[0.5em] mb-2 uppercase">Email Transmission</p>
+                    <p class="text-[9px] text-gray-300 tracking-[0.5em] mb-2 uppercase">Email</p>
                     <a href="mailto:kumar.gauthamarvind@gmail.com" class="text-sm md:text-lg break-all hover:text-[var(--neon)] transition">kumar.gauthamarvind@gmail.com</a>
                 </div>
                 <div class="group">
-                    <p class="text-[9px] text-gray-300 tracking-[0.5em] mb-2 uppercase">Professional Matrix</p>
+                    <p class="text-[9px] text-gray-300 tracking-[0.5em] mb-2 uppercase">LinkedIn</p>
                     <a href="https://linkedin.com/in/gauthamarvind-kumar/" target="_blank" class="text-sm md:text-lg hover:text-[var(--neon)] transition underline">LINKEDIN PROFILE</a>
                 </div>
             </div>
@@ -94,8 +94,8 @@
     <section class="bg-image-section min-h-screen flex flex-col justify-center px-6 md:px-20" style="background-image: url('https://images.unsplash.com/photo-1639322537228-f710d846310a?q=80&w=2000&auto=format&fit=crop');">
         <div class="overlay"></div>
         <div class="content-relative ai-reveal active">
-            <p class="tech-font text-[var(--neon)] text-[9px] md:text-xs mb-4 tracking-[0.5em]">SYSTEM STATUS: OPERATIONAL</p>
-            <h1 class="hero-title tech-font text-5xl md:text-[80px] leading-none mb-6 font-black uppercase tracking-tighter">
+            <p class="tech-font text-[var(--neon)] text-[9px] md:text-xs mb-4 tracking-[0.5em]">BUSINESS PROCESS LEAD</p>
+            <h1 class="hero-title tech-font text-5xl md:text-[64px] leading-none mb-6 font-black uppercase tracking-tighter">
                 Building Better <br> <span class="neon-text">Business Processes.</span>
             </h1>
             <p class="text-lg md:text-2xl text-gray-400 max-w-3xl font-light leading-relaxed">
@@ -278,7 +278,7 @@
                 if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
             }
             draw() {
-                ctx.fillStyle = 'rgba(0, 240, 255, 0.15)';
+                ctx.fillStyle = 'rgba(217, 189, 128, 0.15)';
                 ctx.beginPath(); ctx.arc(this.x, this.y, 0.8, 0, Math.PI * 2); ctx.fill();
             }
         }
@@ -290,7 +290,7 @@
                 for (let j = i + 1; j < particles.length; j++) {
                     const dist = Math.hypot(particles[i].x - particles[j].x, particles[i].y - particles[j].y);
                     if (dist < 120) {
-                        ctx.strokeStyle = `rgba(0, 240, 255, ${0.15 - dist / 120 * 0.15})`;
+                        ctx.strokeStyle = `rgba(217, 189, 128, ${0.15 - dist / 120 * 0.15})`;
                         ctx.lineWidth = 0.5; ctx.beginPath(); ctx.moveTo(particles[i].x, particles[i].y);
                         ctx.lineTo(particles[j].x, particles[j].y); ctx.stroke();
                     }
